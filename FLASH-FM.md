@@ -17,3 +17,7 @@ En primera vista aquí es mostrarà el menú per mostrar les taules dels meus ar
 ![](https://user-images.githubusercontent.com/71660913/119992445-d8692300-bfca-11eb-8f01-98b6e306c916.png)
 
 Al clicar les primeres 2 consultes estan compilades i posades a la taula des de un xml i les 2 inferiors estan amb json.
+
+![](https://user-images.githubusercontent.com/71660913/119993960-6f82aa80-bfcc-11eb-9591-fe68c9a7ac52.png)
+
+Al clicar al boto Track Love ens apareixera com a que tenim guardada la cansó de track love als nostres preferits en la web.
